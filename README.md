@@ -1,13 +1,13 @@
-HR & Customer Analytics Dashboard (Power BI)
+## HR & Customer Analytics Dashboard (Power BI)
 
 A technical, end-to-end BI project showcasing data modeling, ETL, and DAX development using real-world HR and customer data.
 
-📌 Project Summary
+# 📌 Project Summary
 
 This repository contains a unified HR & Customer Analytics Dashboard built in Power BI, demonstrating complete BI workflow skills—data ingestion, transformation, modeling, KPI creation, and visualization.
 The solution focuses on delivering scalable, accurate, and insight-rich analytics for workforce management and customer performance tracking.
 
-🛠️ Technical Stack
+# 🛠️ Technical Stack
 
 Power BI Desktop
 Power Query (M Language)
@@ -15,7 +15,7 @@ DAX (Time Intelligence, KPI Calculations, Measures)
 Star Schema Data Modeling
 Excel/CSV/SQL Data Sources
 
-🧩 Technical Features
+# 🧩 Technical Features
 
 End-to-end ETL using Power Query (cleaning, merging, normalization)
 Optimized star schema with dimension & fact tables
@@ -24,7 +24,7 @@ Parameterized calculations for scalability
 Drill-through pages, dynamic tooltips, and bookmark navigation
 Performance-optimized visuals and relationships
 
-📊 Analytics Coverage
+# 📊 Analytics Coverage
 
 HR Analytics
 Headcount, demographics, hiring funnel
@@ -40,7 +40,7 @@ CLV, churn analysis, retention trends
 Product & region performance breakdown
 
 
-▶️ Usage
+# ▶️ Usage
 
 Clone the repo
 Open the .pbix file in Power BI Desktop
